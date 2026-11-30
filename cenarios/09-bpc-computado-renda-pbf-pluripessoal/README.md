@@ -107,6 +107,8 @@ cálculo da renda per capita.
 
 [Íntegra em `../../jurisprudencia/1021798-16.2025.4.01.3700.md`]
 
+> **Atualização (30/11/2026):** a sentença de procedência neste processo transitou em julgado sem recurso da União. A decisão de tutela é também a principal referência do pedido subsidiário do § 3º (ver seção própria abaixo).
+
 **Processo 1084920-37.2024.4.01.3700** — mesmo juízo (3ª Vara Federal
 Cível/SJMA), mesmo juiz. Decisão de tutela de urgência de 30/04/2025.
 Autora: Elizabeth Vale Alves. Fundamentação da mesma natureza da decisão
@@ -151,6 +153,8 @@ as parcelas pretéritas desde a cessação do benefício.
 
 [Íntegra em `../../jurisprudencia/1022829-17.2024.4.01.3600.md`]
 
+> ⚠️ **Sentença reformada (30/11/2026):** decisão monocrática de 21/10/2026 da 12ª Turma 4.0 adjunta à 1ª Turma Recursal do Maranhão (Rel. Juiz Federal Rubem Lima de Paula Filho) deu provimento ao recurso da União com base no Tema 296 da TNU. Agravo interno da DPU pendente. Não citar como julgado favorável.
+
 **Processo 5004017-08.2025.4.04.7004** — 2ª Vara Federal de
 Umuarama/PR. Juiz Lindomar de Sousa Coqueiro Junior. Sentença de
 15/10/2025. Autora: Ludmila Felipe Silva. Fundamentos: o BPC/LOAS compõe o
@@ -186,6 +190,23 @@ determinar a implantação do benefício em 15 dias.
 Dispositivo: declara a inaplicabilidade do art. 4º, §2º, da Lei nº 14.601/2023 ao caso concreto, determina a reinclusão com exclusão do BPC do cálculo da renda e condena a União às parcelas vencidas desde janeiro de 2025; honorários de 10% em favor da DPU (Tema 1.002 do STF). Sentença sujeita a recurso; há agravo de instrumento da União contra a tutela.
 
 [Íntegra em `../../jurisprudencia/1022780-30.2025.4.01.3700.md`]
+
+## Pedido subsidiário — omissão na regulamentação do art. 4º, § 3º
+
+O § 3º do art. 4º da Lei 14.601/2023 faculta ao Poder Executivo autorizar o desconto de faixas percentuais do BPC da pessoa com deficiência no cálculo da renda per capita. Sem regulamentação, sustenta-se, subsidiariamente à inconstitucionalidade do § 2º, a exclusão integral do benefício por interpretação conforme a Constituição. As duas tutelas da 3ª Vara Federal Cível da SJMA (1021798-16.2025.4.01.3700, de 24/04/2025, com sentença de procedência transitada em julgado sem recurso da União; e 1084920-37.2024.4.01.3700, de 30/04/2025; Juiz Federal Ivo Anselmo Höhn Junior) acolheram o argumento:
+
+> "Por fim, a ausência de regulamentação do §3º do art. 4º pela Administração Pública revela omissão inconstitucional, o que justifica a aplicação de interpretação conforme a Constituição com exclusão integral do BPC do cálculo, ao menos enquanto não houver norma infralegal adequada."
+
+Contraponto a enfrentar: a 14ª Turma Recursal de SP (RI 5051401-66.2025.4.03.6301, Rel. Juíza Federal Fernanda Souza Hutzler, nov/2026) reformou sentença que aplicava essa omissão, entendendo que o § 3º é mera faculdade e só autoriza desconto em faixas percentuais.
+
+## Estado da tese em 2º grau e no STF (levantamento de 30/11/2026)
+
+> ⚠️ Risco alto fora do 1º grau.
+
+- **Turmas Recursais de SP — contrárias:** 14ª TR, RI 5051401-66.2025.4.03.6301 (nov/2026); 14ª TR, RI 5024746-91.2024.4.03.6301 (recurso da DPU desprovido em 03/2025; RE inadmitido; ARE 1.594.413/SP; trânsito em 06/2026); 11ª TR, RI 5005409-82.2025.4.03.6301 (caso do modelo "Inicial 25.861" — recurso da DPU desprovido em 16/09/2026; trânsito em 03/11/2026); 3ª TR, RI 5003240-29.2024.4.03.6311 (inconstitucionalidade não conhecida por inovação recursal — suscitá-la sempre desde a inicial). Os acórdãos dos dois RIs da DPU/SP foram conferidos pelo andamento processual; o inteiro teor não foi lido.
+- **Sentença de Cuiabá (1022829-17.2024.4.01.3600) reformada** por decisão monocrática de 21/10/2026 (Tema 296/TNU); agravo interno pendente.
+- **Único colegiado favorável:** 1ª TR/SJMT, RI 1023679-71.2024.4.01.3600 (29/05/2025), com PUIL da União inadmitido na origem.
+- **STF:** 2ª Turma, ARE 1.586.055 AgR-segundo (Rel. Min. Gilmar Mendes, j. 31/08/2026) — matéria infraconstitucional, ofensa reflexa, Súmula 279; monocráticas no mesmo sentido (ARE 1.588.599, ARE 1.604.834, ARE 1.579.294; RE 1.616.777, por falta de fundamentação da repercussão geral). A chance real da tese está na sentença de 1º grau.
 
 ## Pedidos
 
