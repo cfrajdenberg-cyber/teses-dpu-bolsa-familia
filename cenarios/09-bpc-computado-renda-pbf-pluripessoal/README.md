@@ -107,7 +107,7 @@ cálculo da renda per capita.
 
 [Íntegra em `../../jurisprudencia/1021798-16.2025.4.01.3700.md`]
 
-> **Atualização (30/11/2026):** a sentença de procedência neste processo transitou em julgado sem recurso da União. A decisão de tutela é também a principal referência do pedido subsidiário do § 3º (ver seção própria abaixo).
+> **Atualização (30/11/2026):** a sentença de 12/08/2026 (parcial procedência, com afastamento do art. 4º, § 2º, no caso concreto) transitou em julgado sem recurso da União. A decisão de tutela é também a principal referência do pedido subsidiário do § 3º (ver seção própria abaixo).
 
 **Processo 1084920-37.2024.4.01.3700** — mesmo juízo (3ª Vara Federal
 Cível/SJMA), mesmo juiz. Decisão de tutela de urgência de 30/04/2025.
