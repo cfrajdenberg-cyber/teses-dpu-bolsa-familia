@@ -193,7 +193,7 @@ Dispositivo: declara a inaplicabilidade do art. 4º, §2º, da Lei nº 14.601/20
 
 ## Pedido subsidiário — omissão na regulamentação do art. 4º, § 3º
 
-O § 3º do art. 4º da Lei 14.601/2023 faculta ao Poder Executivo autorizar o desconto de faixas percentuais do BPC da pessoa com deficiência no cálculo da renda per capita. Sem regulamentação, sustenta-se, subsidiariamente à inconstitucionalidade do § 2º, a exclusão integral do benefício por interpretação conforme a Constituição. As duas tutelas da 3ª Vara Federal Cível da SJMA (1021798-16.2025.4.01.3700, de 24/04/2025, com sentença de procedência transitada em julgado sem recurso da União; e 1084920-37.2024.4.01.3700, de 30/04/2025; Juiz Federal Ivo Anselmo Höhn Junior) acolheram o argumento:
+O § 3º do art. 4º da Lei 14.601/2023 faculta ao Poder Executivo autorizar o desconto de faixas percentuais do BPC da pessoa com deficiência no cálculo da renda per capita. Sem regulamentação, sustenta-se, subsidiariamente à inconstitucionalidade do § 2º, a exclusão integral do benefício por interpretação conforme a Constituição. As duas tutelas da 3ª Vara Federal Cível da SJMA (1021798-16.2025.4.01.3700, de 24/04/2025, com sentença de parcial procedência de 12/08/2026, transitada em julgado sem recurso da União; e 1084920-37.2024.4.01.3700, de 30/04/2025; Juiz Federal Ivo Anselmo Höhn Junior) acolheram o argumento:
 
 > "Por fim, a ausência de regulamentação do §3º do art. 4º pela Administração Pública revela omissão inconstitucional, o que justifica a aplicação de interpretação conforme a Constituição com exclusão integral do BPC do cálculo, ao menos enquanto não houver norma infralegal adequada."
 
